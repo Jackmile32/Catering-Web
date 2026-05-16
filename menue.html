@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Menü — Klein's Catering Köln · Büffets, Fitness & Business</title>
+<meta name="description" content="Unser Menü bei Klein's Catering Köln: Klassische Büffets, Fitness- & Healthy-Konzepte sowie Business-Fingerfood und Messecatering. HACCP-zertifiziert, ab 25 Personen." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============ PAGE HEADER ============ -->
+<header class="page-header">
+  <div class="container">
+    <span class="eyebrow center">Unser Menü</span>
+    <h1>Drei Welten<br>– eine <em>Küche</em>.</h1>
+    <p>Vom regionalen Klassiker bis zur Business-Lunch-Linie: Unser Menü ist in drei klar gedachte Welten gegliedert. Jedes Büffet wird auf Ihren Anlass, Ihre Gäste und Ihre kulinarischen Wünsche angepasst.</p>
+  </div>
+</header>
+
+<!-- ============ TIER TABS ============ -->
+<div class="tier-tabs" id="tierTabs">
+  <div class="tier-tabs-inner">
+    <button class="tier-tab" data-tier="basics" type="button">
+      <span class="tier-tab-num">I.</span>
+      <span class="tier-tab-label">Basics</span>
+      <span class="tier-tab-count">14 Buffets</span>
+    </button>
+    <button class="tier-tab" data-tier="komfort" type="button">
+      <span class="tier-tab-num">II.</span>
+      <span class="tier-tab-label">Fitness</span>
+      <span class="tier-tab-count">15 Buffets</span>
+    </button>
+    <button class="tier-tab" data-tier="business" type="button">
+      <span class="tier-tab-num">III.</span>
+      <span class="tier-tab-label">Business</span>
+      <span class="tier-tab-count">5 Buffets</span>
+    </button>
+  </div>
+</div>
+
+<!-- ============ TIER 1: BASICS ============ -->
+<section class="menu-tier tier-basics" id="basics">
+  <div class="container">
+    <div class="menu-tier-head reveal">
+      <span class="menu-tier-num">I.</span>
+      <span class="tier-pill">Basics · Regional · Nachhaltig</span>
+      <h2>Klassiker für jeden <em>Anlass</em>.</h2>
+      <p>Für Privat- und Firmenfeiern, Familienfeste, Hochzeiten und Geburtstage. Regional gedacht, nachhaltig zubereitet — die solide Grundlage unseres Hauses.</p>
+    </div>
+
+    <!-- A. Klassiker -->
+    <div class="menu-category reveal">
+      <span class="menu-cat-label">A · Klassiker</span>
+      <h3 class="menu-cat-title">Die Bewährten.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="klassisches-bueffet-1.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Bestseller</span>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=90" alt="Klassisches Büffet 1">
+            <span class="menu-rich-num">N° 01</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Klassisches Büffet 1</h4>
+            <p>Unser bewährter Bestseller: Vielfältige Salate, herzhafte Hauptgerichte, klassische Beilagen und Desserts — ausgewogen und für jeden Geschmack.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="klassisches-bueffet-2.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Gehoben</span>
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900&q=90" alt="Klassisches Büffet 2">
+            <span class="menu-rich-num">N° 02</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Klassisches Büffet 2</h4>
+            <p>Die gehobene Variante: Fischvariationen-Platte, drei Fleisch-Medaillons in Burgundersauce, Spätzle und Kleine Natas mit Karamellcrème.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="koelsches-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Köln</span>
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900&q=90" alt="Kölsches Büffet">
+            <span class="menu-rich-num">N° 03</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Kölsches Büffet</h4>
+            <p>Schlachtplatte mit Flönz und Fleischwurst, Halven Hahn, Reibekuchen mit Lachs, Honigkrustenbraten in Kölschsauce und Apfel-Pfannküchlein.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="rustikales-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=90" alt="Rustikales Büffet">
+            <span class="menu-rich-num">N° 04</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Rustikales Büffet</h4>
+            <p>Hausgemachte Rinderrouladen, wahlweise Schweine-Kräuterbraten oder Rheinischer Sauerbraten, Schupfnudel-Gemüsepfanne und Rote Grütze.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- B. International -->
+    <div class="menu-category reveal">
+      <span class="menu-cat-label">B · International</span>
+      <h3 class="menu-cat-title">Die Reisefreudigen.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="mediterranes-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=900&q=90" alt="Mediterranes Büffet">
+            <span class="menu-rich-num">N° 05</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Mediterranes Büffet</h4>
+            <p>Sonne auf dem Tisch: Antipasti, gegrilltes Gemüse, mediterrane Fisch- und Fleischspezialitäten, würzige Kräuter und Olivenöl.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="asiatisches-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=900&q=90" alt="Asiatisches Büffet">
+            <span class="menu-rich-num">N° 06</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Asiatisches Büffet</h4>
+            <p>Aromatisch und leicht: Wok-Gerichte, Sushi-Auswahl, asiatische Salate, Currys und Reis-Variationen — eine kulinarische Fernreise.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="tapas-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=900&q=90" alt="Tapas Büffet">
+            <span class="menu-rich-num">N° 07</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Kalt-Warme Tapas</h4>
+            <p>14 Tapas (Bruschetta, gefüllte Datteln, Spinatküchlein, Garnelen), 4 Hauptspeisen mit veganer Bandnudeln-Option und Crème Catalana im Glas.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="laenderbueffets.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Auf Anfrage</span>
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=900&q=90" alt="Länderbüffets auf Anfrage">
+            <span class="menu-rich-num">N° 08</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Länderbüffets auf Anfrage</h4>
+            <p>Italienisch, französisch, orientalisch, griechisch, spanisch — oder Ihr Wunschland. Sechs Konzepte als Inspiration, individuell gestaltet.</p>
+            <div class="menu-rich-meta">
+              <span>nach Wunsch</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- C. Specials -->
+    <div class="menu-category reveal">
+      <span class="menu-cat-label">C · Specials</span>
+      <h3 class="menu-cat-title">Die Erlebnisreichen.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="grillbueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1592861956120-e524fc739696?w=900&q=90" alt="Grillbüffet">
+            <span class="menu-rich-num">N° 09</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Grillbüffet</h4>
+            <p>Neun Salat-Variationen, Olivenbratwurst, Hüftsteaks mit Honig-Kräutermarinade, Geflügel „Caipirinha", Fischspieße und Halloumi-Päckchen — alles frisch vom Grill.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="live-cooking-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Showcooking</span>
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=90" alt="Live Cooking">
+            <span class="menu-rich-num">N° 10</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Live Cooking</h4>
+            <p>Vorspeisen im Glas, Wok-Station mit Hähnchen-Kokos-Curry und Teriyaki-Rind, Tagliatelle frisch aus dem Parmesanleib — Schauspiel direkt am Tisch.</p>
+            <div class="menu-rich-meta">
+              <span>ab 30 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="flying-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Empfang</span>
+            <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=900&q=90" alt="Flying Büffet">
+            <span class="menu-rich-num">N° 11</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Flying Büffet</h4>
+            <p>Acht kalte Häppchen — Saltim Bocca, Vitello Tonnato, Lamm mit Ras el hanout —, vier warme Variationen und Dessert mit Bailey's-Espuma. Serviert direkt am Gast.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="streetfood-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900&q=90" alt="Streetfood Büffet">
+            <span class="menu-rich-num">N° 12</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Streetfood-Büffet</h4>
+            <p>Bratwurst und Salsiccia vom Grill, Burger-Station zum Selber-Belegen, Pulled-Pork und Reibekuchen — abgerundet mit Eis im Hörnchen.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="kinder-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Familie</span>
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=900&q=90" alt="Kinderbüffet">
+            <span class="menu-rich-num">N° 13</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Kinderessen „Pippi Langstrumpf"</h4>
+            <p>Schnitzel, Frikadellen, Mini-Burger zum Selber-Belegen, Hot Dogs oder Mini-Pizzen. Plus Wackelpudding und am Ende eine kleine süße Wundertüte.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Kinder</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="mottobueffets.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Auf Wunsch</span>
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=900&q=90" alt="Mottobüffets">
+            <span class="menu-rich-num">N° 14</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Mottobüffets auf Wunsch</h4>
+            <p>Vintage, James Bond, Karneval, 90er-Jahre, Hochzeit, oder ein eigenes Motto — sechs Inspirations-Beispiele plus alles Weitere auf Wunsch.</p>
+            <div class="menu-rich-meta">
+              <span>nach Wunsch</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="menu-cta-row reveal">
+      <p>Welche Klassiker passen zu Ihrem Event?</p>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Angebot anfragen <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIER 2: KOMFORT / FITNESS ============ -->
+<section class="menu-tier tier-komfort" id="komfort">
+  <div class="container">
+    <div class="menu-tier-head reveal">
+      <span class="menu-tier-num">II.</span>
+      <span class="tier-pill">Komfort · Fitness · High Protein</span>
+      <h2>Bewusst essen, voller <em>Energie</em>.</h2>
+      <p>Für Firmen mit Gesundheitsfokus, Sportstudios, Studioevents, Workshops, Allergiker und Sportmannschaften. Frisch, leicht, voller Nährstoffe — und voller Geschmack.</p>
+    </div>
+
+    <!-- A. Healthy Konzepte -->
+    <div class="menu-category reveal">
+      <h3 class="menu-cat-title">Leicht. Frisch. Bewusst.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="bowls.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">5 Sorten</span>
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900&q=90" alt="Bowls">
+            <span class="menu-rich-num">N° 01</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Bowls</h4>
+            <p>Asiabowl, Fischbowl, Miebowl, Mexicobowl und Italiabowl — je 400–500 g pro Person. Ideal für Lunch und Tagungen.</p>
+            <div class="menu-rich-meta">
+              <span>min. 10 Stück / Sorte</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="healthy-snacks.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Healthy</span>
+            <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=900&q=90" alt="Healthy Snacks">
+            <span class="menu-rich-num">N° 02</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Healthy Snacks</h4>
+            <p>Energy Bar mit Ingwer-Kurkuma-Shot, Protein-Shakes ohne Pulver, Smoothies, Wraps in 4 Varianten und süße Auswahl nach Wunsch.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="kontakt.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Detox</span>
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=900&q=90" alt="Green Detox Büffet">
+            <span class="menu-rich-num">N° 03</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Green Detox Büffet</h4>
+            <p>Basisch, leicht und frisch. Grüne Komponenten, viel Rohkost, Kräuter und kalt gepresste Drinks — für einen klaren Kopf und einen leichten Bauch.</p>
+            <div class="menu-rich-meta">
+              <span>auf Anfrage</span>
+              <span class="menu-rich-arrow">Anfragen</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="kontakt.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=900&q=90" alt="Mediterrane Balance">
+            <span class="menu-rich-num">N° 04</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Mediterrane Balance</h4>
+            <p>Viel Gemüse, gesunde Fette, Olivenöl, Fisch und Vollkorn — die mediterrane Küche als Schlüssel zu nachhaltiger Energie und Wohlbefinden.</p>
+            <div class="menu-rich-meta">
+              <span>auf Anfrage</span>
+              <span class="menu-rich-arrow">Anfragen</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="kontakt.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Ayurveda</span>
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=90" alt="Ayurveda Light">
+            <span class="menu-rich-num">N° 05</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Ayurveda Light</h4>
+            <p>Warm, bekömmlich und gewürzbetont. Sanft auf den Magen, harmonisch im Geschmack — perfekt für Workshops und Retreats.</p>
+            <div class="menu-rich-meta">
+              <span>auf Anfrage</span>
+              <span class="menu-rich-arrow">Anfragen</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="kontakt.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Regional</span>
+            <img src="https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=900&q=90" alt="Regional & Clean">
+            <span class="menu-rich-num">N° 06</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Regional &amp; Clean</h4>
+            <p>Saisonal aus regionaler Quelle. Unverarbeitete Zutaten, klare Aromen, keine Zusatzstoffe — Clean Eating in seiner ehrlichsten Form.</p>
+            <div class="menu-rich-meta">
+              <span>auf Anfrage</span>
+              <span class="menu-rich-arrow">Anfragen</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span class="marquee-item">Schnelle und nachhaltige Energie</span>
+        <span class="marquee-item">Proteinreich und regenerationsfördernd</span>
+        <span class="marquee-item">Frische + Vitamine</span>
+        <span class="marquee-item">Extras / Power-Optionen</span>
+        <span class="marquee-item">Clean Eating Style</span>
+        <span class="marquee-item">Protein Bowls</span>
+        <span class="marquee-item">Fitness Bowls Stationen</span>
+        <span class="marquee-item">Schnelle und nachhaltige Energie</span>
+        <span class="marquee-item">Proteinreich und regenerationsfördernd</span>
+        <span class="marquee-item">Frische + Vitamine</span>
+        <span class="marquee-item">Extras / Power-Optionen</span>
+        <span class="marquee-item">Clean Eating Style</span>
+        <span class="marquee-item">Protein Bowls</span>
+        <span class="marquee-item">Fitness Bowls Stationen</span>
+      </div>
+    </div>
+
+    <!-- B. High Protein & Sportler -->
+    <div class="menu-category reveal">
+      <h3 class="menu-cat-title">Stark. Ausgewogen. Regenerierend.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="protein-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">High Protein</span>
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900&q=90" alt="Protein-Büffet">
+            <span class="menu-rich-num">N° 07</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Protein-Büffet</h4>
+            <p>Thunfisch-Gurken-Bites, Roastbeefröllchen, Lachs in Kräuterkruste, Kichererbsencurry, Protein Chili und Skyr Cheesecake. 3 Gänge.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="protein-fingerfood-1.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">High Protein</span>
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=900&q=90" alt="Protein Fingerfood 1">
+            <span class="menu-rich-num">N° 08</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Protein Fingerfood ①</h4>
+            <p>Knusprige Tofu-Sticks, Falafel mit Hummus, Eiweiß-Muffins, Lachscrêpes mit Meerrettich, Hähnchenspieße und Skyr-Cups mit Beeren.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="protein-fingerfood-2.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">High Protein</span>
+            <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=900&q=90" alt="Protein Fingerfood 2">
+            <span class="menu-rich-num">N° 09</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Protein Fingerfood ②</h4>
+            <p>Hähnchen-Paprikaspieße, Edamame-Hummus, Tempeh-Spieße, Mini-Wraps in 3 Varianten (Hähnchen/Lachs/Tofu) und Matchapudding.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="protein-fruehstueck.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Frühstück</span>
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900&q=90" alt="Protein Frühstück">
+            <span class="menu-rich-num">N° 10</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Protein Frühstück</h4>
+            <p>Ingwer-Kurkuma-Shot, 3 Protein-Shakes ohne Pulver, Nussbrot mit Hummus, Spinat-Lachsrolle, Bananen Pancakes und Chiapudding.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span class="marquee-item">Low Carb &amp; High Protein Snacks</span>
+        <span class="marquee-item">Fit &amp; Sweet ohne Industriezucker</span>
+        <span class="marquee-item">Functional Drinks · Smoothies · Shots</span>
+        <span class="marquee-item">Strong &amp; Balanced</span>
+        <span class="marquee-item">Clean Fuel</span>
+        <span class="marquee-item">Regeneration + Power</span>
+        <span class="marquee-item">Gesunderhaltung</span>
+        <span class="marquee-item">Low Carb &amp; High Protein Snacks</span>
+        <span class="marquee-item">Fit &amp; Sweet ohne Industriezucker</span>
+        <span class="marquee-item">Functional Drinks · Smoothies · Shots</span>
+        <span class="marquee-item">Strong &amp; Balanced</span>
+        <span class="marquee-item">Clean Fuel</span>
+        <span class="marquee-item">Regeneration + Power</span>
+        <span class="marquee-item">Gesunderhaltung</span>
+      </div>
+    </div>
+
+    <!-- C. Frei-von Büffets -->
+    <div class="menu-category reveal">
+      <h3 class="menu-cat-title">Vegan, vegetarisch, ohne Gluten oder Laktose.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="vegetarisches-fingerfoodbueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Vegetarisch</span>
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=900&q=90" alt="Vegetarisches Fingerfoodbüffet">
+            <span class="menu-rich-num">N° 11</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Vegetarisches Fingerfoodbüffet</h4>
+            <p>Lauchkuchen, Falafelspieße, gefüllte Datteln mit Ziegenkäse, Blätterteigschiffchen mit Schafskäse, 5 Salate in kleinen Schälchen.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="vegetarisches-veganes-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Vegan &amp; Veg</span>
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=900&q=90" alt="Vegetarisches-Veganes Büffet">
+            <span class="menu-rich-num">N° 12</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Vegetarisches-Veganes Büffet</h4>
+            <p>Orientalisches Taboulé, Falafel mit Hummus, gefüllte Teigtaschen, vegane Frikadellen, Thailändischer Gemüsetopf und Vegane Crème Brûlée.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="kontakt.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Vegan</span>
+            <img src="https://images.unsplash.com/photo-1592861956120-e524fc739696?w=900&q=90" alt="Veganes Grillbüffet">
+            <span class="menu-rich-num">N° 13</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Veganes Grillbüffet</h4>
+            <p>Vom Grill ohne tierische Produkte: marinierte Gemüsespieße, Tofu-Steaks, vegane Burger, Halloumi-Ersatz und farbenfrohe Salate.</p>
+            <div class="menu-rich-meta">
+              <span>auf Anfrage</span>
+              <span class="menu-rich-arrow">Anfragen</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="glutenfreies-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Glutenfrei</span>
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=90" alt="Glutenfreies Büffet">
+            <span class="menu-rich-num">N° 14</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Glutenfreies Büffet</h4>
+            <p>Glutenfreies Brot, Lachs in 3 Variationen, Rote-Beete-Falafel, Rosmarin-Hähnchen mit Reisnudeln, Buchweizen-Nudeln mit Bärlauch-Pesto.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="laktosefreies-bueffet.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Laktosefrei</span>
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=900&q=90" alt="Laktosefreies Büffet">
+            <span class="menu-rich-num">N° 15</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Laktosefreies Büffet</h4>
+            <p>Luftgetrockneter Schinken mit Melone, Quinoasalat, Maispoularde mit Orangen-Pfefferglasur, Rind in Kokossahne und Schokomousse mit Mandelmilch.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <p class="menu-note">Allergiker, Unverträglichkeiten, individuelle Ernährungsformen — sprechen Sie uns an. Wir kochen für Ihre Gruppe, nicht nach Schema F.</p>
+
+    <div class="menu-cta-row reveal">
+      <p>Welches Konzept passt zu Ihrem Event?</p>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Beratung anfragen <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIER 3: BUSINESS ============ -->
+<section class="menu-tier tier-business" id="business">
+  <div class="container">
+    <div class="menu-tier-head reveal">
+      <span class="menu-tier-num">III.</span>
+      <span class="tier-pill">Business · Premium · Hochwertig</span>
+      <h2>Business Catering<br>auf <em>Spitzenniveau</em>.</h2>
+      <p>Für Firmenfeiern, Tagungen, Seminare, Kundenevents und Messen. Repräsentativ, effizient und gesund — damit Sie sich auf Ihre Gäste konzentrieren können.</p>
+    </div>
+
+    <!-- A. Fingerfood -->
+    <div class="menu-category reveal">
+      <h3 class="menu-cat-title">Klein. Fein. Repräsentativ.</h3>
+      <div class="menu-rich-grid">
+
+        <a href="fingerfood-bueffet-1.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Kölsch</span>
+            <img src="https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=900&q=90" alt="Fingerfood Büffet 1">
+            <span class="menu-rich-num">N° 01</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Fingerfood Büffet ①</h4>
+            <p>Kölsch-betont: Flönz auf Schwarzbrot, „Mini Dom Halven Hahn", kleine Reibekuchen mit Lachs, Frikadellenspieße. 8 Teile pro Person.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="fingerfood-bueffet-2.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Modern</span>
+            <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=900&q=90" alt="Fingerfood Büffet 2">
+            <span class="menu-rich-num">N° 02</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Fingerfood Büffet ②</h4>
+            <p>Leicht &amp; modern: Röstis mit Lachs, Entenbrustspieße, Bagels mit Ziegenkäse, Zigarren-Börek und Quinoapudding. 8 Teile pro Person.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="fingerfood-bueffet-3.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">International</span>
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=90" alt="Fingerfood Büffet 3">
+            <span class="menu-rich-num">N° 03</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Fingerfood Büffet ③</h4>
+            <p>Garnelen im Filoteig, Lachscrêpes, Rinderhackbällchen mit Mandel-Zimt, Pumpernickel mit Tête Moîne, asiatische Wraps. 8 Teile pro Person.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="koelsch-mediterrane-fingerfood.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Kölsch &amp; Süd</span>
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=900&q=90" alt="Kölsch-mediterrane Fingerfood">
+            <span class="menu-rich-num">N° 04</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Kölsch-mediterrane Fingerfood</h4>
+            <p>Lokal trifft Süd: Kölsche Klassiker + mediterrane Häppchen + Dessert im Glas + warmer Teil (Currywurst, Chili). 9 Teile pro Person.</p>
+            <div class="menu-rich-meta">
+              <span>ab 25 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="snacks-tagungen.html" class="menu-rich-card">
+          <div class="menu-rich-img">
+            <span class="menu-rich-tag">Tagung</span>
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=90" alt="Snacks für Tagungen &amp; Konferenzen">
+            <span class="menu-rich-num">N° 05</span>
+          </div>
+          <div class="menu-rich-body">
+            <h4>Snacks für Tagungen &amp; Konferenzen</h4>
+            <p>Partybrötchen, Bagels in 5 Variationen, Sandwiches, Stullen, Wraps, Laugenbrezel, Mini-Croissants, Obstkorb und Schokoriegel.</p>
+            <div class="menu-rich-meta">
+              <span>ab 10 Personen</span>
+              <span class="menu-rich-arrow">Details</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="menu-cta-row reveal">
+      <p>Repräsentativ, pünktlich, unkompliziert — sprechen wir über Ihre Veranstaltung.</p>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Business-Anfrage <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4 1 .5.4.8.8 1 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-1 1.4-.4.5-.8.8-1.4 1-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-1-.5-.4-.8-.8-1-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 1-1.4.4-.5.8-.8 1.4-1 .4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.3a6.5 6.5 0 100 13 6.5 6.5 0 000-13zm0 10.7a4.2 4.2 0 110-8.4 4.2 4.2 0 010 8.4zm6.8-10.9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8 17v-7H6v7h2zM7 9a1.2 1.2 0 100-2.4A1.2 1.2 0 007 9zm11 8v-4c0-1.7-1.3-3-3-3-1 0-1.6.5-1.9 1v-.8h-2v7h2v-4c0-.7.5-1.2 1.2-1.2.7 0 1.2.5 1.2 1.2V17h2.5z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M16.5 2h-3v13.2c0 1.5-1.2 2.7-2.7 2.7s-2.7-1.2-2.7-2.7 1.2-2.7 2.7-2.7c.3 0 .6.1.9.2v-3.1c-.3-.1-.6-.1-.9-.1C7.6 9.5 5 12.1 5 15.2S7.6 21 10.8 21s5.8-2.6 5.8-5.8V8.6c1.2.8 2.7 1.4 4.4 1.4V6.9c-2.6 0-4.5-2.2-4.5-4.9z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

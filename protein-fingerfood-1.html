@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Protein Fingerfood ① — Klein's Catering Köln</title>
+<meta name="description" content="Protein Fingerfood ① von Klein's Catering Köln — knusprige Tofu-Sticks, Falafel mit Hummus, Eiweiß-Muffins, Lachscrêpes, Hähnchenspieße und Skyr-Cups mit Beeren. Proteinreich und ausgewogen. Ab 25 Personen, HACCP-zertifiziert." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="menue.html">Menü</a>
+      <span class="breadcrumb-sep">·</span>
+      <a href="menue.html#business">Business</a>
+      <span class="breadcrumb-sep">·</span>
+      <span>Fingerfood · High Protein</span>
+    </div>
+    <span class="eyebrow center">Protein Fingerfood · ①</span>
+    <h1>Protein Fingerfood <em>①</em>.</h1>
+    <p>Proteinreich und leicht. Knusprige Tofu-Sticks, Falafel mit Hummus, Eiweiß-Muffins, Lachscrêpes mit Meerrettichcreme und Skyr-Cups mit Beeren — Energie für aktive Teams.</p>
+  </div>
+</header>
+
+<section class="buffet-body">
+  <div class="container">
+    <div class="buffet-grid">
+
+      <div class="buffet-menu reveal">
+        <span class="buffet-menu-eyebrow">Speisefolge</span>
+        <h2>Häppchen mit <em>Power</em>.</h2>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Herzhafte Auswahl</span>
+          <ul>
+            <li>Knusprige Tofu Sticks <span class="sep">|</span> Sesam</li>
+            <li>Falafel Bällchen <span class="sep">|</span> Hummus</li>
+            <li>Eiweiß-Muffins <span class="sep">|</span> Spinat <span class="sep">|</span> Feta</li>
+            <li>Lachscrêpes <span class="sep">|</span> Frischkäse <span class="sep">|</span> Meerrettichcreme</li>
+            <li>Hähnchenspieße <span class="sep">|</span> Paprika</li>
+            <li>Cottage Cheese Cups <span class="sep">|</span> Paprika <span class="sep">|</span> Kräuter</li>
+            <li>Gurken Schiffchen <span class="sep">|</span> Hüttenkäse <span class="sep">|</span> Kirschtomaten</li>
+            <li>Saatenbrot <span class="sep">|</span> Avocado-Limettencreme</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Süß</span>
+          <ul>
+            <li>Skyr Cups <span class="sep">|</span> Beeren <span class="sep">|</span> Nüsse</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="buffet-side reveal">
+        <h2>Über dieses <em>Büffet</em>.</h2>
+        <p>Protein Fingerfood ① ist die proteinreiche Alternative zur klassischen Fingerfood-Auswahl — ideal für Sportclub-Events, Fitnessstudio-Empfänge, Gesundheits-Workshops und gesundheitsbewusste Firmen. Knusprige Tofu-Sticks mit Sesam, Falafel mit Hummus, Eiweiß-Muffins mit Spinat und Feta liefern pflanzliches Protein.</p>
+        <p>Lachscrêpes mit Meerrettichcreme, Hähnchenspieße und Cottage-Cheese-Cups mit Paprika ergänzen den tierischen Teil. Saatenbrot mit Avocado-Limettencreme und Skyr-Cups mit Beeren und Nüssen zum Abschluss — proteinreich, leicht und voller Energie.</p>
+
+        <div class="buffet-images">
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=700&q=85" alt="Protein-Häppchen">
+            <span class="buffet-image-caption">Häppchen</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=700&q=85" alt="Falafel und Tofu">
+            <span class="buffet-image-caption">Vegetarisch</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=700&q=85" alt="Hähnchen">
+            <span class="buffet-image-caption">Hähnchen</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&q=85" alt="Skyr Cups">
+            <span class="buffet-image-caption">Skyr</span>
+          </div>
+        </div>
+
+        <div class="buffet-info-grid">
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Ab</div>
+            <div class="buffet-info-value">25 Personen</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Profil</div>
+            <div class="buffet-info-value">High Protein</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Anlass</div>
+            <div class="buffet-info-value">Fitness &amp; Sport</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Standard</div>
+            <div class="buffet-info-value">HACCP-zert.</div>
+          </div>
+        </div>
+
+        <a href="kontakt.html" class="btn btn-primary" data-magnetic>Dieses Büffet anfragen <span class="arrow"></span></a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="buffet-cta-section">
+  <div class="container">
+    <span class="eyebrow center">Weiter entdecken</span>
+    <h2>Weitere <em>Protein-Konzepte</em>.</h2>
+    <p>Protein Fingerfood ②, Protein-Vollbüffet oder Bowls — entdecke die anderen proteinreichen Konzepte.</p>
+    <div class="buffet-cta-row">
+      <a href="menue.html#business" class="btn btn-outline">Alle Business <span class="arrow"></span></a>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Beratung anfragen <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

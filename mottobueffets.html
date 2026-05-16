@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mottobüffets auf Wunsch — Klein's Catering Köln</title>
+<meta name="description" content="Mottobüffets auf Wunsch von Klein's Catering Köln — Vintage, James Bond, Karneval, 90er-Jahre, Hochzeitsmotto und mehr. Wir gestalten Ihr Buffet passend zum Motto Ihres Events. Ab 25 Personen, HACCP-zertifiziert." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="menue.html">Menü</a>
+      <span class="breadcrumb-sep">·</span>
+      <a href="menue.html#basics">Basics</a>
+      <span class="breadcrumb-sep">·</span>
+      <span>Specials · auf Wunsch</span>
+    </div>
+    <span class="eyebrow center">Auf Wunsch · Individuell</span>
+    <h1>Motto<em>büffets</em>.</h1>
+    <p>Vintage, James Bond, Karneval, 90er-Jahre — wir gestalten Ihr Buffet passend zum Motto Ihres Events. Vom Tellerdekor bis zur Garnitur, alles abgestimmt auf den Anlass.</p>
+  </div>
+</header>
+
+<section class="welten">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Beispiele · Auswahl</span>
+      <h2>Welches Motto wird<br>Ihr <em>Abend</em>?</h2>
+      <p>Eine Auswahl an Mottos, die wir bereits umgesetzt haben. Jedes Buffet wird passend zur Stimmung, Garnitur und Tisch-Inszenierung gestaltet.</p>
+    </div>
+
+    <div class="welten-grid">
+
+      <div class="welt-card reveal">
+        <div class="welt-num">I.</div>
+        <h3>Vintage &amp; Gatsby</h3>
+        <div class="welt-sub">20er &amp; 50er Jahre</div>
+        <p class="welt-desc">Champagner-Empfang, Canapé-Stationen, Pralinen-Etagère, klassische Cocktails und elegant arrangierte Vorspeisen — die goldenen Zwanziger leben auf.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Gatsby</span>
+          <span class="welt-tag">Art Déco</span>
+          <span class="welt-tag">Klassisch</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">II.</div>
+        <h3>James Bond &amp; Casino</h3>
+        <div class="welt-sub">Eleganz &amp; Glamour</div>
+        <p class="welt-desc">Shaken-not-stirred-Martinis, Beluga-Linsen-Caviar, Rinderfilet-Carpaccio, Austern-Station und Black-Tie-Service — Glamour wie aus dem Kinofilm.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Casino-Royale</span>
+          <span class="welt-tag">Black-Tie</span>
+          <span class="welt-tag">Glamour</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">III.</div>
+        <h3>Karneval &amp; Kölsch</h3>
+        <div class="welt-sub">Jeck &amp; herzlich</div>
+        <p class="welt-desc">Reibekuchen, Halver Hahn, Kölner Flönz, Bützchen-Pralinen und natürlich Kölsch — das jecke Buffet für Karnevals-Sitzungen, Karnevalsbälle und Rosenmontag.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Karneval</span>
+          <span class="welt-tag">Kölsch</span>
+          <span class="welt-tag">Rheinisch</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">IV.</div>
+        <h3>90er &amp; Retro</h3>
+        <div class="welt-sub">Nostalgie pur</div>
+        <p class="welt-desc">Hausmacher-Frikadellen, Toast Hawaii, Schnittchen-Auswahl, Käseigel und bunte Götterspeise im Glas — das nostalgische Buffet für Ü40-Partys.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">90er</span>
+          <span class="welt-tag">Retro</span>
+          <span class="welt-tag">Nostalgie</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">V.</div>
+        <h3>Hochzeit &amp; Romantik</h3>
+        <div class="welt-sub">Elegant &amp; persönlich</div>
+        <p class="welt-desc">Rosé-Empfang, edle Fingerfood-Auswahl, drei-Gang-Menü mit individueller Note, Hochzeitstorte und Mitternachts-Snack — jedes Detail abgestimmt auf Ihre Liebesgeschichte.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Boho</span>
+          <span class="welt-tag">Klassisch</span>
+          <span class="welt-tag">Modern</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">VI.</div>
+        <h3>Ihr Wunsch-Motto</h3>
+        <div class="welt-sub">Individuell · Maßgeschneidert</div>
+        <p class="welt-desc">Halloween, Western, Hollywood, Mittelalter, Garten-Party — jedes Motto, jeder Stil, jede Inszenierung. Sagen Sie uns Ihren Wunsch, wir setzen ihn um.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Auf Wunsch</span>
+          <span class="welt-tag">Kreativ</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="buffet-cta-section" style="background:var(--bg)">
+  <div class="container">
+    <span class="eyebrow center">So funktioniert's</span>
+    <h2>Drei Schritte zum<br><em>Mottobüffet</em>.</h2>
+    <p style="max-width:680px;margin:0 auto 3rem;">Erzählen Sie uns von Ihrem Event und Wunsch-Motto — wir entwickeln eine stimmige Inszenierung aus Speisen, Garnitur und Service.</p>
+
+    <div class="process-grid" style="max-width:1100px;margin:0 auto;">
+      <div class="process-step">
+        <div class="process-num">I</div>
+        <h3>Motto nennen</h3>
+        <p>Vintage, Bond, Karneval oder etwas ganz Eigenes? Erzählen Sie uns, wohin Ihr Event führen soll.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">II</div>
+        <h3>Konzept erstellen</h3>
+        <p>Wir gestalten Speisen, Tellerdekor, Garnitur und Service passend zur Stimmung Ihres Mottos.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">III</div>
+        <h3>Tasting &amp; Inszenierung</h3>
+        <p>Auf Wunsch ein Tasting vorab — wir bringen am Eventtag das passende Mobiliar und Personal mit.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">IV</div>
+        <h3>Ihre Gäste staunen</h3>
+        <p>Sie genießen, Ihre Gäste sind begeistert — und das Motto bleibt unvergesslich.</p>
+      </div>
+    </div>
+
+    <div class="buffet-cta-row" style="margin-top:4rem;">
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Jetzt anfragen <span class="arrow"></span></a>
+      <a href="menue.html#basics" class="btn btn-outline">Zurück zu Basics <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

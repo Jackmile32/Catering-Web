@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Klein's Catering Köln — Frische Büffets & Menüs seit über 25 Jahren</title>
+<meta name="description" content="Klein's Catering Köln — Frische Büffets, Menüs & Catering-Service seit über 25 Jahren. HACCP-zertifiziert, ab 25 Personen. Inh. Michaela Klein." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-issue">Édition Köln · Anno <span>2026</span></div>
+
+  <div class="leaves" aria-hidden="true">
+    <img src="assets/leaves/leaf.png" alt="" class="leaf leaf-1">
+    <img src="assets/leaves/leaf5.png" alt="" class="leaf leaf-2">
+    <img src="assets/leaves/leaf9.png" alt="" class="leaf leaf-3">
+    <img src="assets/leaves/leaf10.png" alt="" class="leaf leaf-4">
+    <img src="assets/leaves/leaf1.png" alt="" class="leaf leaf-5">
+    <img src="assets/leaves/leaf14.png" alt="" class="leaf leaf-6">
+    <img src="assets/leaves/leaf3.png" alt="" class="leaf leaf-7">
+  </div>
+
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">Premium Catering · Köln · Seit 1999</span>
+        <h1 class="hero-headline">
+          <span class="word"><span>Wir kochen</span></span><br>
+          <span class="word"><span>für <em>Köln</em></span></span><br>
+          <span class="word"><span>&amp; Region.</span></span>
+        </h1>
+        <p class="hero-lead">Über 25 Jahre Leidenschaft für frische, hochwertige Büffets und Menüs. Ab 25 Personen, HACCP-zertifiziert, täglich frisch zubereitet — mit Lieferung und Aufbau direkt zu Ihrem Event.</p>
+        <div class="hero-cta-row">
+          <a href="kontakt.html" class="btn btn-primary" data-magnetic>Jetzt anfragen <span class="arrow"></span></a>
+          <a href="menue.html" class="btn btn-outline">Unser Menü</a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-meta-item">Erfahrung<strong>25+ Jahre</strong></div>
+          <div class="hero-meta-item">Events pro Jahr<strong>200+</strong></div>
+          <div class="hero-meta-item">Inhaberin<strong>M. Klein</strong></div>
+        </div>
+      </div>
+
+      <div class="hero-disk-wrap">
+        <div class="hero-disk-glow"></div>
+        <div class="hero-disk-bg">
+          <img src="assets/food_bg.png" alt="">
+        </div>
+        <div class="hero-disk">
+          <img src="assets/food_disk.png" alt="Klein's Catering — Frische Büffets aus Köln">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-indicator-line"></div>
+  </div>
+</header>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust-strip">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <div class="trust-num">25<sup>+</sup></div>
+        <div class="trust-label">Jahre Erfahrung</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-num">200<sup>+</sup></div>
+        <div class="trust-label">Events / Jahr</div>
+        <div class="trust-sub">Köln &amp; Region</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-num">50<sup>+</sup></div>
+        <div class="trust-label">Büffet-Variationen</div>
+        <div class="trust-sub">Individuell angepasst</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-num">HACCP</div>
+        <div class="trust-label">Zertifiziert</div>
+        <div class="trust-sub">Höchste Hygiene-Standards</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item">Hochzeiten</span>
+    <span class="marquee-item">Firmenevents</span>
+    <span class="marquee-item">Geburtstage</span>
+    <span class="marquee-item">Galas</span>
+    <span class="marquee-item">Live Cooking</span>
+    <span class="marquee-item">Kölsche Büffets</span>
+    <span class="marquee-item">Mediterrane Küche</span>
+    <span class="marquee-item">Empfänge</span>
+    <span class="marquee-item">Hochzeiten</span>
+    <span class="marquee-item">Firmenevents</span>
+    <span class="marquee-item">Geburtstage</span>
+    <span class="marquee-item">Galas</span>
+    <span class="marquee-item">Live Cooking</span>
+    <span class="marquee-item">Kölsche Büffets</span>
+  </div>
+</div>
+
+
+
+<!-- ============ DREI WELTEN ============ -->
+<section class="welten">
+  <div class="section-leaves welten-leaves" aria-hidden="true">
+    <img src="assets/leaves/leaf3.png" alt="" class="leaf leaf-a">
+    <img src="assets/leaves/leaf10.png" alt="" class="leaf leaf-b">
+  </div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Unsere Welten · II</span>
+      <h2>Eine Küche,<br>drei <em>Charaktere</em>.</h2>
+      <p>Vom regionalen Klassiker bis zur Business-Lunch-Linie — unser Menü ist in drei klar gedachte Welten gegliedert. Jedes Büffet wird auf Ihren Anlass abgestimmt.</p>
+    </div>
+
+    <div class="welten-grid">
+
+      <a href="menue.html#basics" class="welt-card reveal">
+        <div class="welt-num">I.</div>
+        <h3>Basics</h3>
+        <div class="welt-sub">Regional · Nachhaltig</div>
+        <p class="welt-desc">Klassische Büffets für Privat- und Firmenfeiern. Vom Kölschen Büffet bis zum Live Cooking — die solide Grundlage unseres Hauses seit 25 Jahren.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Klassiker</span>
+          <span class="welt-tag">International</span>
+          <span class="welt-tag">Specials</span>
+        </div>
+        <span class="welt-arrow">Entdecken <span class="arrow"></span></span>
+      </a>
+
+      <a href="menue.html#komfort" class="welt-card reveal">
+        <div class="welt-num">II.</div>
+        <h3>Komfort</h3>
+        <div class="welt-sub">Fitness · Healthy</div>
+        <p class="welt-desc">Für Sport, Gesundheit und Allergiker. Green Detox, High Protein, vegetarisch, vegan, glutenfrei und laktosefrei — bewusst essen, voller Energie.</p>
+        <span class="welt-arrow">Entdecken <span class="arrow"></span></span>
+      </a>
+
+      <a href="menue.html#business" class="welt-card reveal">
+        <div class="welt-num">III.</div>
+        <h3>Business</h3>
+        <div class="welt-sub">Premium · Hochwertig</div>
+        <p class="welt-desc">Für Firmenfeiern, Tagungen, Seminare und Messen. Fingerfood, leichtes Lunchbüffet und Messecatering — repräsentativ und unkompliziert.</p>
+        <span class="welt-arrow">Entdecken <span class="arrow"></span></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES STRIP — Aus einer Hand ============ -->
+<section class="services-strip">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Aus einer Hand · III</span>
+      <h2>Catering aus einem<br><em>Haus</em>.</h2>
+      <p>Speisen, Getränke, Mobiliar, Equipment und auf Wunsch geschultes Personal — wir kümmern uns um jeden Aspekt Ihres Events. Sie genießen.</p>
+    </div>
+
+    <div class="services-icon-grid">
+
+      <a href="menue.html" class="service-icon-card reveal">
+        <span class="service-icon-num">01 / 05</span>
+        <div class="service-icon-circle">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 7c0 2-2 3-2 5s2 3 2 5"/>
+            <path d="M22 7c0 2-2 3-2 5s2 3 2 5"/>
+            <ellipse cx="20" cy="23" rx="13" ry="2.4"/>
+            <path d="M8.5 24c.7 4 4.6 7 11.5 7s10.8-3 11.5-7"/>
+          </svg>
+        </div>
+        <h4>Speisen</h4>
+        <div class="service-divider"></div>
+        <p>50+ Büffet-Variationen</p>
+      </a>
+
+      <a href="leistungen.html" class="service-icon-card reveal">
+        <span class="service-icon-num">02 / 05</span>
+        <div class="service-icon-circle">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 7h12l-1 11c-.3 3-2.4 5-5 5s-4.7-2-5-5L14 7z"/>
+            <line x1="20" y1="23" x2="20" y2="33"/>
+            <line x1="14.5" y1="33" x2="25.5" y2="33"/>
+            <path d="M15.5 12.5h9" opacity=".5"/>
+          </svg>
+        </div>
+        <h4>Getränke</h4>
+        <div class="service-divider"></div>
+        <p>Wein, Bier, alkoholfrei</p>
+      </a>
+
+      <a href="leistungen.html" class="service-icon-card reveal">
+        <span class="service-icon-num">03 / 05</span>
+        <div class="service-icon-circle">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="14" y1="6" x2="14" y2="14"/>
+            <line x1="11.5" y1="6" x2="11.5" y2="11.5"/>
+            <line x1="16.5" y1="6" x2="16.5" y2="11.5"/>
+            <line x1="14" y1="14" x2="14" y2="34"/>
+            <path d="M26 6c2.4 0 2.4 8 0 8v20"/>
+            <line x1="24" y1="6" x2="28" y2="6"/>
+          </svg>
+        </div>
+        <h4>Equipment</h4>
+        <div class="service-divider"></div>
+        <p>Geschirr, Besteck, Wäsche</p>
+      </a>
+
+      <a href="leistungen.html" class="service-icon-card reveal">
+        <span class="service-icon-num">04 / 05</span>
+        <div class="service-icon-circle">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22c-3.5 0-5.5-4-3.5-7.5C10.5 11 14.5 10 18 12c0-4 4-5 4-5s4 1 4 5c3.5-2 7.5-1 9.5 2.5C37 18 35 22 31.5 22"/>
+            <path d="M12 22v9.5"/>
+            <path d="M28 22v9.5"/>
+            <line x1="12" y1="31.5" x2="28" y2="31.5"/>
+            <line x1="15" y1="26" x2="25" y2="26" opacity=".5"/>
+          </svg>
+        </div>
+        <h4>Personal</h4>
+        <div class="service-divider"></div>
+        <p>Köche, Service, Barista</p>
+      </a>
+
+      <a href="leistungen.html" class="service-icon-card reveal">
+        <span class="service-icon-num">05 / 05</span>
+        <div class="service-icon-circle">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 11c0-2 1.5-3 3-3h12c1.5 0 3 1 3 3v9H11v-9z"/>
+            <line x1="9" y1="20" x2="31" y2="20"/>
+            <line x1="14" y1="20" x2="14" y2="32"/>
+            <line x1="26" y1="20" x2="26" y2="32"/>
+            <line x1="11" y1="14" x2="29" y2="14" opacity=".4"/>
+          </svg>
+        </div>
+        <h4>Mobiliar</h4>
+        <div class="service-divider"></div>
+        <p>Tische, Stühle, Bars</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED BUFFETS ============ -->
+<section class="featured-buffets">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Lieblinge unserer Gäste · IV</span>
+      <h2>Drei Buffets,<br>persönlich <em>empfohlen</em>.</h2>
+      <p>Eine kuratierte Auswahl unserer meistgebuchten Büffets — komplett mit Speisefolge und echten Bildern.</p>
+    </div>
+
+    <div class="featured-grid">
+
+      <a href="klassisches-bueffet-1.html" class="featured-card reveal">
+        <div class="featured-img">
+          <span class="featured-tag">Bestseller</span>
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000&q=90" alt="Klassisches Büffet 1">
+          <span class="featured-num">I.</span>
+        </div>
+        <div class="featured-body">
+          <h3>Klassisches Büffet 1</h3>
+          <p>Drei Gänge, sieben Vorspeisen, vier Hauptspeisen-Komponenten, drei Desserts — die ausgewogene Wahl für jeden Anlass.</p>
+          <div class="featured-meta">
+            <span>ab 25 Personen</span>
+            <span class="featured-meta-arrow">Details ansehen →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="mediterranes-bueffet.html" class="featured-card reveal">
+        <div class="featured-img">
+          <span class="featured-tag">International</span>
+          <img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=1000&q=90" alt="Mediterranes Büffet">
+          <span class="featured-num">II.</span>
+        </div>
+        <div class="featured-body">
+          <h3>Mediterranes Büffet</h3>
+          <p>Antipasti, italienischer Schinken, gefüllte Kalbsröllchen oder Fisch, Falafel und Crème Catalana — Süden auf dem Tisch.</p>
+          <div class="featured-meta">
+            <span>ab 25 Personen</span>
+            <span class="featured-meta-arrow">Details ansehen →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="menue.html#basics" class="featured-card reveal">
+        <div class="featured-img">
+          <span class="featured-tag">Specials</span>
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1000&q=90" alt="Live Cooking">
+          <span class="featured-num">III.</span>
+        </div>
+        <div class="featured-body">
+          <h3>Live Cooking</h3>
+          <p>Churrasco am Spieß, Wok-Station, Pasta-Bar oder Flambier-Show — kulinarisches Schauspiel direkt bei Ihren Gästen.</p>
+          <div class="featured-meta">
+            <span>ab 30 Personen</span>
+            <span class="featured-meta-arrow">Details ansehen →</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Vorgehen · V</span>
+      <h2>Vom ersten Anruf bis<br>zum letzten <em>Teller</em>.</h2>
+      <p>Vier Schritte. Strukturiert, transparent, ohne Überraschungen in der Kalkulation.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="process-num">I</div>
+        <h3>Erstkontakt</h3>
+        <p>Ein persönliches Gespräch. Wir hören zu, fragen nach, verstehen den Anlass.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">II</div>
+        <h3>Angebot</h3>
+        <p>Innerhalb von 48 Stunden: Menüvorschlag, Ablaufplan und transparente Kalkulation.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">III</div>
+        <h3>Vorbereitung</h3>
+        <p>Tasting auf Wunsch, Logistik, Abstimmung mit Location und Gewerken.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">IV</div>
+        <h3>Eventtag</h3>
+        <p>Wir liefern, bauen auf, kümmern uns. Sie genießen — im Hintergrund, wo wir hingehören.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARTNER ============ -->
+<section class="partner-strip">
+  <div class="container">
+    <div class="partner-strip-head reveal">
+      <span class="eyebrow center">Vertrauen verbindet</span>
+      <h3>Unsere <em>Partner</em>.</h3>
+    </div>
+    <div class="partner-strip-grid reveal">
+      <div class="partner-card partner-flip">
+        <div class="partner-flip-inner">
+          <div class="partner-flip-front">
+            <div class="partner-name">1. FC Köln</div>
+            <div class="partner-role">VIP-Caterer</div>
+          </div>
+          <div class="partner-flip-back">
+            <img src="assets/caterer 1.FC.jpg" alt="1. FC Köln Logo" class="partner-logo">
+          </div>
+        </div>
+      </div>
+      <div class="partner-card partner-flip">
+        <div class="partner-flip-inner">
+          <div class="partner-flip-front">
+            <div class="partner-name">Ulrepforte</div>
+            <div class="partner-role">Eventlocation</div>
+          </div>
+          <div class="partner-flip-back">
+            <img src="assets/ülepooz.jpg" alt="Ulrepforte Logo" class="partner-logo">
+          </div>
+        </div>
+      </div>
+      <div class="partner-card partner-flip">
+        <div class="partner-flip-inner">
+          <div class="partner-flip-front">
+            <div class="partner-name">Severinstorburg</div>
+            <div class="partner-role">Eventlocation Köln</div>
+          </div>
+          <div class="partner-flip-back">
+            <span class="partner-mono">S</span>
+            <span class="partner-mono-name">Severinstorburg</span>
+          </div>
+        </div>
+      </div>
+      <div class="partner-card partner-flip">
+        <div class="partner-flip-inner">
+          <div class="partner-flip-front">
+            <div class="partner-name">Lenz und Johlen</div>
+            <div class="partner-role">Rechtsanwälte</div>
+          </div>
+          <div class="partner-flip-back">
+            <img src="assets/lenz-johlen.jpg" alt="Lenz und Johlen Logo" class="partner-logo">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Stimmen · VI</span>
+      <h2>Was unsere<br><em>Gastgeber</em> sagen.</h2>
+    </div>
+
+    <div class="testi-card reveal">
+      <div class="testi-img">
+        <img id="testiImg" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=90" alt="Referenz Portrait">
+      </div>
+      <div class="testi-body">
+        <span class="testi-quote-mark">❝</span>
+        <p class="testi-text" id="testiText">Klein's Catering hat unsere Hochzeit zu einem unvergesslichen Erlebnis gemacht. Das Büffet war wunderschön aufgebaut, die Speisen frisch und köstlich — und das Team war von Anfang bis Ende professionell und herzlich. Absolute Empfehlung!</p>
+        <div class="testi-divider"></div>
+        <div class="testi-author" id="testiAuthor">Sandra &amp; Thomas M.
+          <span class="testi-role">Hochzeit · Köln</span>
+        </div>
+        <div class="testi-controls">
+          <span class="testi-counter"><b id="testiNow">01</b> &nbsp;/&nbsp; <span id="testiTotal">03</span></span>
+          <div class="testi-arrows">
+            <button class="testi-arrow" id="testiPrev" aria-label="Vorherige Stimme">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="testi-arrow" id="testiNext" aria-label="Nächste Stimme">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="section-leaves cta-leaves" aria-hidden="true">
+    <img src="assets/leaves/leaf.png" alt="" class="leaf leaf-a">
+    <img src="assets/leaves/leaf1.png" alt="" class="leaf leaf-b">
+    <img src="assets/leaves/leaf5.png" alt="" class="leaf leaf-c">
+    <img src="assets/leaves/leaf14.png" alt="" class="leaf leaf-d">
+  </div>
+  <div class="container">
+    <span class="eyebrow center">Bereit für Ihr Event?</span>
+    <h2>Erzählen Sie uns<br>von Ihrem <em>Anlass</em>.</h2>
+    <p>Persönlich, kostenfrei, unverbindlich. Wir antworten innerhalb von 24 Stunden mit einem ersten Konzeptvorschlag und transparenter Kalkulation.</p>
+    <div class="final-cta-row">
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Jetzt anfragen <span class="arrow"></span></a>
+      <a href="menue.html" class="btn btn-ghost">Unser Menü ansehen</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4 1 .5.4.8.8 1 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-1 1.4-.4.5-.8.8-1.4 1-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-1-.5-.4-.8-.8-1-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 1-1.4.4-.5.8-.8 1.4-1 .4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.3a6.5 6.5 0 100 13 6.5 6.5 0 000-13zm0 10.7a4.2 4.2 0 110-8.4 4.2 4.2 0 010 8.4zm6.8-10.9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8 17v-7H6v7h2zM7 9a1.2 1.2 0 100-2.4A1.2 1.2 0 007 9zm11 8v-4c0-1.7-1.3-3-3-3-1 0-1.6.5-1.9 1v-.8h-2v7h2v-4c0-.7.5-1.2 1.2-1.2.7 0 1.2.5 1.2 1.2V17h2.5z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M16.5 2h-3v13.2c0 1.5-1.2 2.7-2.7 2.7s-2.7-1.2-2.7-2.7 1.2-2.7 2.7-2.7c.3 0 .6.1.9.2v-3.1c-.3-.1-.6-.1-.9-.1C7.6 9.5 5 12.1 5 15.2S7.6 21 10.8 21s5.8-2.6 5.8-5.8V8.6c1.2.8 2.7 1.4 4.4 1.4V6.9c-2.6 0-4.5-2.2-4.5-4.9z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

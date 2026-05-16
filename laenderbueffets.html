@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Länderbüffets auf Anfrage — Klein's Catering Köln</title>
+<meta name="description" content="Länderbüffets auf Anfrage von Klein's Catering Köln — italienisch, französisch, orientalisch, griechisch und viele mehr. Wir gestalten Ihr Wunsch-Buffet individuell. Ab 25 Personen, HACCP-zertifiziert." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="menue.html">Menü</a>
+      <span class="breadcrumb-sep">·</span>
+      <a href="menue.html#basics">Basics</a>
+      <span class="breadcrumb-sep">·</span>
+      <span>International · auf Anfrage</span>
+    </div>
+    <span class="eyebrow center">Auf Anfrage · Individuell</span>
+    <h1>Länder<em>büffets</em>.</h1>
+    <p>Italien, Frankreich, Orient, Griechenland und mehr. Spezifische Länderbüffets stellen wir Ihnen auf Wunsch individuell zusammen — abgestimmt auf Anlass, Gästezahl und Geschmack.</p>
+  </div>
+</header>
+
+<section class="welten">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow center">Beispiele · Auswahl</span>
+      <h2>Welches Land soll<br>auf Ihrem <em>Tisch</em> stehen?</h2>
+      <p>Eine Auswahl an Konzepten, die wir bereits vielfach umgesetzt haben. Sprechen Sie uns gern auf weitere Länder oder Kombinationen an.</p>
+    </div>
+
+    <div class="welten-grid">
+
+      <div class="welt-card reveal">
+        <div class="welt-num">I.</div>
+        <h3>Italienisch</h3>
+        <div class="welt-sub">Antipasti · Pasta · Dolci</div>
+        <p class="welt-desc">Vitello Tonnato, Antipasti Misti, frische Pasta-Stationen, Saltimbocca, Tiramisu im Glas — eine kulinarische Reise durch Italiens Regionen.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Toskana</span>
+          <span class="welt-tag">Süditalien</span>
+          <span class="welt-tag">Norditalien</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">II.</div>
+        <h3>Französisch</h3>
+        <div class="welt-sub">Bistro · Brasserie</div>
+        <p class="welt-desc">Quiches, Pâtés, Käseauswahl mit Baguette, Coq au Vin, Boeuf Bourguignon, Crème brûlée und Tarte Tatin — französische Eleganz auf jeder Etage.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Provence</span>
+          <span class="welt-tag">Burgund</span>
+          <span class="welt-tag">Bistro</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">III.</div>
+        <h3>Orientalisch</h3>
+        <div class="welt-sub">Levante · Marokko</div>
+        <p class="welt-desc">Mezze-Auswahl mit Hummus und Tahina, Falafel, Lamm-Tajine mit Couscous, Maqluba, Baklava und Kardamom-Café — Aromen aus 1001 Nacht.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Levante</span>
+          <span class="welt-tag">Marokko</span>
+          <span class="welt-tag">Persien</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">IV.</div>
+        <h3>Griechisch</h3>
+        <div class="welt-sub">Meze · Souvlaki</div>
+        <p class="welt-desc">Tzatziki, Taramas, gefüllte Weinblätter, Souvlaki und Gyros vom Spieß, Moussaka, Bauernsalat mit Feta und Galaktoboureko zum Abschluss.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Meze</span>
+          <span class="welt-tag">Vom Spieß</span>
+          <span class="welt-tag">Ägäis</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">V.</div>
+        <h3>Spanisch</h3>
+        <div class="welt-sub">Tapas · Paella</div>
+        <p class="welt-desc">Patatas Bravas, Gambas al Ajillo, Chorizo, Pimientos de Padrón, Paella mit Meeresfrüchten und Crème Catalana — die Sonne Spaniens auf dem Tisch.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Andalusien</span>
+          <span class="welt-tag">Katalonien</span>
+          <span class="welt-tag">Tapas</span>
+        </div>
+      </div>
+
+      <div class="welt-card reveal">
+        <div class="welt-num">VI.</div>
+        <h3>Ihr Wunschland</h3>
+        <div class="welt-sub">Individuell · Maßgeschneidert</div>
+        <p class="welt-desc">Mexiko, Vietnam, Indien, Skandinavien, Karibik — jedes Land, jede Region, jede Spezialität. Sagen Sie uns Ihren Wunsch, wir gestalten das Buffet.</p>
+        <div class="welt-tags">
+          <span class="welt-tag">Welt-weit</span>
+          <span class="welt-tag">Auf Wunsch</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="buffet-cta-section" style="background:var(--bg)">
+  <div class="container">
+    <span class="eyebrow center">So funktioniert's</span>
+    <h2>Drei Schritte zu Ihrem<br><em>Länderbüffet</em>.</h2>
+    <p style="max-width:680px;margin:0 auto 3rem;">Erzählen Sie uns von Ihrem Anlass und Wunschland — wir entwickeln innerhalb von 48 Stunden ein passendes Konzept mit transparenter Kalkulation.</p>
+
+    <div class="process-grid" style="max-width:1100px;margin:0 auto;">
+      <div class="process-step">
+        <div class="process-num">I</div>
+        <h3>Wunschland nennen</h3>
+        <p>Italien, Marokko, Mexiko? Sagen Sie uns, welche Küche Sie auf den Tisch bringen wollen.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">II</div>
+        <h3>Konzept erstellen</h3>
+        <p>Wir entwickeln Vorspeisen, Hauptgänge und Desserts passend zum Land und Anlass.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">III</div>
+        <h3>Tasting &amp; Eventtag</h3>
+        <p>Auf Wunsch ein Tasting vorab — am Eventtag liefern und bauen wir auf.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">IV</div>
+        <h3>Sie genießen</h3>
+        <p>Wir kümmern uns um alles. Sie konzentrieren sich auf Ihre Gäste.</p>
+      </div>
+    </div>
+
+    <div class="buffet-cta-row" style="margin-top:4rem;">
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Jetzt anfragen <span class="arrow"></span></a>
+      <a href="menue.html#basics" class="btn btn-outline">Zurück zu Basics <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

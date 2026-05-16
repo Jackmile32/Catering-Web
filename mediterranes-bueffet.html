@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mediterranes Büffet — Klein's Catering Köln</title>
+<meta name="description" content="Mediterranes Büffet von Klein's Catering Köln — Antipasti, italienischer Schinken, Lachs, gefüllte Kalbsröllchen und Crème Catalana. Süden auf dem Tisch. Ab 25 Personen, HACCP-zertifiziert." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============ PAGE HEADER ============ -->
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="menue.html">Menü</a>
+      <span class="breadcrumb-sep">·</span>
+      <a href="menue.html#basics">Basics</a>
+      <span class="breadcrumb-sep">·</span>
+      <span>International</span>
+    </div>
+    <span class="eyebrow center">Internationales Büffet · B</span>
+    <h1>Mediterranes <em>Büffet</em>.</h1>
+    <p>Süden auf dem Tisch. Antipasti, italienischer Schinken, gegarte Fischfilets und Crème Catalana — eine Reise von Köln ans Mittelmeer ohne Umwege.</p>
+  </div>
+</header>
+
+<!-- ============ BODY: MENU + SIDE ============ -->
+<section class="buffet-body">
+  <div class="container">
+    <div class="buffet-grid">
+
+      <div class="buffet-menu reveal">
+        <span class="buffet-menu-eyebrow">Speisefolge</span>
+        <h2>Drei Gänge,<br>südliche <em>Lebensart</em>.</h2>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Vorspeisen</span>
+          <ul>
+            <li>Italienischer Schinken <span class="sep">|</span> Salamiauswahl <span class="sep">|</span> Peperoni <span class="sep">|</span> Oliven</li>
+            <li>Anti Pasti Mista <span class="sep">|</span> Balsamicoessig</li>
+            <li>Gefüllte Champignons <span class="sep">|</span> Spinat <span class="sep">|</span> Mozzarella</li>
+            <li>Lachsmedaillons <span class="sep">|</span> Garnelen <span class="sep">|</span> Gemüse <span class="sep">|</span> Limonenschaum</li>
+            <li>Rosa gebratenes Roastbeef <span class="sep">|</span> rote Zwiebelkonfitüre</li>
+            <li>Gefüllte Blätterteigtaschen <span class="sep">|</span> Gemüse <span class="sep">|</span> Feta</li>
+            <li>Geflämmter Ziegenkäse <span class="sep">|</span> Rucola <span class="sep">|</span> Parmesansplittern</li>
+            <li>Linsensalat <span class="sep">|</span> Gemüsewürfeln</li>
+            <li>Cous-Cous-Minz-Salat</li>
+            <li>Ciabatta <span class="sep">|</span> Baguette <span class="sep">|</span> mediterrane Dips <span class="sep">|</span> Butter</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Hauptgänge</span>
+          <ul>
+            <li>Gefüllte Kalbsröllchen <span class="sep">|</span> Blattspinat <span class="sep">|</span> Sahnesauce <span class="sep">|</span> frische Fettuccine</li>
+            <li class="course-or">oder</li>
+            <li>Fischfilet in der Folie gegart <span class="sep">|</span> Gemüsewürfeln <span class="sep">|</span> Weißweinsauce <span class="sep">|</span> Wildreis</li>
+            <li>Geflügelbrust auf italienischem Gemüse <span class="sep">|</span> Tomatenjus <span class="sep">|</span> Rosmarinkartoffeln</li>
+            <li>Falafelbällchen <span class="sep">|</span> vegane Lauch-Dattelsauce</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Dessert</span>
+          <ul>
+            <li>Matcha Creme <span class="sep">|</span> Blaubeeren</li>
+            <li>Crème Catalana <span class="sep">|</span> Himbeersugo</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="buffet-side reveal">
+        <h2>Über dieses <em>Büffet</em>.</h2>
+        <p>Das Mediterrane Büffet bringt mediterrane Lebensart auf Ihren Tisch: italienische Antipasti, Fisch &amp; Meeresfrüchte, geschmorte Kalbsröllchen und süße Klassiker wie Crème Catalana. Zwei Hauptgang-Alternativen — Kalbsröllchen oder Fisch — lassen Sie die Charakteristik des Büffets fein-abstimmen.</p>
+        <p>Vegetarische und vegane Komponenten sind selbstverständlich enthalten: Falafelbällchen mit veganer Lauch-Dattelsauce, Cous-Cous-Minz-Salat und gefüllte Blätterteigtaschen. Alle Speisen werden am Tag Ihres Events frisch zubereitet.</p>
+
+        <div class="buffet-images">
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=700&q=85" alt="Antipasti-Auswahl">
+            <span class="buffet-image-caption">Antipasti</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700&q=85" alt="Fettuccine mit Kalbsröllchen">
+            <span class="buffet-image-caption">Hauptgang</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&q=85" alt="Crème Catalana">
+            <span class="buffet-image-caption">Dessert</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=700&q=85" alt="Mediterrane Buffet-Tafel">
+            <span class="buffet-image-caption">Tafel</span>
+          </div>
+        </div>
+
+        <div class="buffet-info-grid">
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Ab</div>
+            <div class="buffet-info-value">25 Personen</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Stil</div>
+            <div class="buffet-info-value">Mediterran</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Service</div>
+            <div class="buffet-info-value">Inkl. Aufbau</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Standard</div>
+            <div class="buffet-info-value">HACCP-zert.</div>
+          </div>
+        </div>
+
+        <a href="kontakt.html" class="btn btn-primary" data-magnetic>Dieses Büffet anfragen <span class="arrow"></span></a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA SECTION ============ -->
+<section class="buffet-cta-section">
+  <div class="container">
+    <span class="eyebrow center">Weiter entdecken</span>
+    <h2>Weitere <em>Länderbüffets</em>.</h2>
+    <p>Asiatisches Büffet, Tapas Büffet oder zurück zu den Klassikern — entdecke unsere weiteren Konzepte.</p>
+    <div class="buffet-cta-row">
+      <a href="menue.html#basics" class="btn btn-outline">Alle Basics <span class="arrow"></span></a>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Beratung anfragen <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4 1 .5.4.8.8 1 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-1 1.4-.4.5-.8.8-1.4 1-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-1-.5-.4-.8-.8-1-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 1-1.4.4-.5.8-.8 1.4-1 .4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.3a6.5 6.5 0 100 13 6.5 6.5 0 000-13zm0 10.7a4.2 4.2 0 110-8.4 4.2 4.2 0 010 8.4zm6.8-10.9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8 17v-7H6v7h2zM7 9a1.2 1.2 0 100-2.4A1.2 1.2 0 007 9zm11 8v-4c0-1.7-1.3-3-3-3-1 0-1.6.5-1.9 1v-.8h-2v7h2v-4c0-.7.5-1.2 1.2-1.2.7 0 1.2.5 1.2 1.2V17h2.5z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M16.5 2h-3v13.2c0 1.5-1.2 2.7-2.7 2.7s-2.7-1.2-2.7-2.7 1.2-2.7 2.7-2.7c.3 0 .6.1.9.2v-3.1c-.3-.1-.6-.1-.9-.1C7.6 9.5 5 12.1 5 15.2S7.6 21 10.8 21s5.8-2.6 5.8-5.8V8.6c1.2.8 2.7 1.4 4.4 1.4V6.9c-2.6 0-4.5-2.2-4.5-4.9z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

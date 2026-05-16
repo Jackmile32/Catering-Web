@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bowls — Klein's Catering Köln</title>
+<meta name="description" content="Bowls von Klein's Catering Köln — Asiabowl, Fischbowl, Miebowl, Mexicobowl und Italiabowl. Jeweils ca. 400–500g pro Bowl. Bestellung mindestens 10 Stück pro Sorte. HACCP-zertifiziert." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="menue.html">Menü</a>
+      <span class="breadcrumb-sep">·</span>
+      <a href="menue.html#business">Business</a>
+      <span class="breadcrumb-sep">·</span>
+      <span>Bowls</span>
+    </div>
+    <span class="eyebrow center">Bowls · 5 Sorten</span>
+    <h1>Klein's <em>Bowls</em>.</h1>
+    <p>Fünf ausgewogene Bowls in einer Schüssel. Asia, Fisch, Mie, Mexico und Italia — jede ca. 400–500g pro Person, ideal für Lunch, Tagungen und gesundheitsbewusste Teams.</p>
+    <p style="font-family:'Manrope',sans-serif;font-size:.85rem;color:var(--ink-mute);margin-top:1.2rem;font-style:italic;">Bestellung mindestens 10 Stück pro Sorte.</p>
+  </div>
+</header>
+
+<section class="buffet-body">
+  <div class="container">
+    <div class="buffet-grid">
+
+      <div class="buffet-menu reveal">
+        <span class="buffet-menu-eyebrow">5 Bowls · ca. 400–500g pro Person</span>
+        <h2>Fünf Welten<br>in einer <em>Schüssel</em>.</h2>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Asiabowl</span>
+          <ul>
+            <li>Sobanudeln <span class="sep">|</span> Hokkaidokürbis <span class="sep">|</span> Spitzpaprika <span class="sep">|</span> Edamame <span class="sep">|</span> Mungosprossen <span class="sep">|</span> Mango</li>
+            <li>Sesam Hähnchen <span class="sep">|</span> Sesam Tofu <span class="sep">|</span> Tahini-Dressing <span class="sep">|</span> Soja Dressing</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Fischbowl</span>
+          <ul>
+            <li>Vollkornreis <span class="sep">|</span> Süßkartoffeln <span class="sep">|</span> Avocado <span class="sep">|</span> Babyspinat <span class="sep">|</span> Granatapfel <span class="sep">|</span> Dillgurken</li>
+            <li>Pulled Lachs <span class="sep">|</span> Räucher-Tofu <span class="sep">|</span> Limetten-Dressing <span class="sep">|</span> Senf-Dressing</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Miebowl</span>
+          <ul>
+            <li>Mienudeln <span class="sep">|</span> Edamame <span class="sep">|</span> Hokkaidokürbis <span class="sep">|</span> Rote Paprika <span class="sep">|</span> Brokkoli <span class="sep">|</span> Cashewkernen</li>
+            <li>Teriyaki Hähnchen <span class="sep">|</span> Asiatische Hafertaler <span class="sep">|</span> Sesam-Dressing <span class="sep">|</span> Mango-Dressing</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Mexicobowl</span>
+          <ul>
+            <li>Quinoa <span class="sep">|</span> Wildreis <span class="sep">|</span> gegrillte Paprika <span class="sep">|</span> Mais <span class="sep">|</span> Schwarze Bohnen <span class="sep">|</span> Tomaten <span class="sep">|</span> Avocado</li>
+            <li>Rindfleischstreifen <span class="sep">|</span> Soja-Hackfleisch <span class="sep">|</span> Salsa-Dressing <span class="sep">|</span> Koriander-Dressing</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Italiabowl</span>
+          <ul>
+            <li>Vollkornnudeln <span class="sep">|</span> gegrilltes Gemüse <span class="sep">|</span> getrocknete Tomaten <span class="sep">|</span> Rucola <span class="sep">|</span> Parmesan <span class="sep">|</span> Kürbiskerne</li>
+            <li>Putenstreifen <span class="sep">|</span> gebratene Kräuter-Seitlinge <span class="sep">|</span> Balsamico-Dressing <span class="sep">|</span> Senf-Dressing</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="buffet-side reveal">
+        <h2>Über unsere <em>Bowls</em>.</h2>
+        <p>Klein's Bowls sind das perfekte Lunch-Konzept für Tagungen, Workshops und moderne Firmen-Events. Jede Bowl bringt 400–500g ausgewogene Komposition — Basis (Reis, Nudeln, Quinoa), Gemüse-Auswahl, Protein-Quelle (Hähnchen, Lachs, Rind oder Tofu) und zwei Dressings zur Wahl.</p>
+        <p>Fünf verschiedene Welten — von der Asiabowl mit Sesam-Hähnchen über die Fischbowl mit Pulled Lachs und die Mexicobowl mit Soja-Hackfleisch bis zur Italiabowl mit gegrillten Kräuter-Seitlingen. Bestellung mindestens 10 Stück pro Sorte. Jede Bowl ist eine vollständige Mahlzeit für eine Person.</p>
+
+        <div class="buffet-images">
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=700&q=85" alt="Asia Bowl">
+            <span class="buffet-image-caption">Asia</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=700&q=85" alt="Fisch Bowl">
+            <span class="buffet-image-caption">Fisch</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700&q=85" alt="Italia Bowl">
+            <span class="buffet-image-caption">Italia</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=700&q=85" alt="Mexico Bowl">
+            <span class="buffet-image-caption">Mexico</span>
+          </div>
+        </div>
+
+        <div class="buffet-info-grid">
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Pro Bowl</div>
+            <div class="buffet-info-value">400–500 g</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Min. Menge</div>
+            <div class="buffet-info-value">10 Stück / Sorte</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Anlass</div>
+            <div class="buffet-info-value">Lunch &amp; Tagung</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Standard</div>
+            <div class="buffet-info-value">HACCP-zert.</div>
+          </div>
+        </div>
+
+        <a href="kontakt.html" class="btn btn-primary" data-magnetic>Bowls anfragen <span class="arrow"></span></a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="buffet-cta-section">
+  <div class="container">
+    <span class="eyebrow center">Weiter entdecken</span>
+    <h2>Weitere <em>Lunch-Konzepte</em>.</h2>
+    <p>Protein-Büffet, Healthy Snacks oder Vegetarisches Fingerfood — entdecke unsere weiteren leichten Konzepte.</p>
+    <div class="buffet-cta-row">
+      <a href="menue.html#business" class="btn btn-outline">Alle Business <span class="arrow"></span></a>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Beratung anfragen <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

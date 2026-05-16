@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Healthy Snacks — Klein's Catering Köln</title>
+<meta name="description" content="Healthy Snacks von Klein's Catering Köln — Energy Bar, Ingwer-Kurkuma-Shot, Protein-Shakes ohne Pulver, Smoothies, Wraps, Belegte Vollkorn-Sandwiches, Falafelspieße mit Hummus, Skyr Cheesecake und Overnight Oats. Gesund und proteinreich. Ab 25 Personen, HACCP-zertifiziert." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+<div class="page-frame"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="nav-brand-img">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menue.html" class="active">Menü</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="kontakt.html" class="nav-cta">Anfrage</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="menue.html">Menü</a>
+      <span class="breadcrumb-sep">·</span>
+      <a href="menue.html#business">Business</a>
+      <span class="breadcrumb-sep">·</span>
+      <span>Healthy Snacks</span>
+    </div>
+    <span class="eyebrow center">Bowls &amp; Snacks · Healthy</span>
+    <h1>Healthy <em>Snacks</em>.</h1>
+    <p>Energy Bar, Ingwer-Kurkuma-Shot, Protein-Shakes ohne Pulver, Smoothies und Wraps in drei Varianten — plus gesunde Snacks und vier süße Optionen zur Wahl.</p>
+  </div>
+</header>
+
+<section class="buffet-body">
+  <div class="container">
+    <div class="buffet-grid">
+
+      <div class="buffet-menu reveal">
+        <span class="buffet-menu-eyebrow">Snack-Konzept</span>
+        <h2>Gesund &amp; <em>frisch</em>.</h2>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Energy Bar</span>
+          <ul>
+            <li>Ingwer-Kurkuma-Shot</li>
+            <li><strong style="font-family:'Manrope',sans-serif;font-weight:600;color:var(--ink);">Protein-Shakes</strong> <em>(ohne Pulver)</em>: Banane <span class="sep">|</span> Skyr <span class="sep">|</span> Beeren</li>
+            <li>Avocado <span class="sep">|</span> Banane <span class="sep">|</span> Chiasamen <span class="sep">|</span> Mandelmilch</li>
+            <li class="course-or">oder</li>
+            <li><strong style="font-family:'Manrope',sans-serif;font-weight:600;color:var(--ink);">Smoothies</strong>: Beern <span class="sep">|</span> Gurke <span class="sep">|</span> Skyr</li>
+            <li>Melone <span class="sep">|</span> Gurke <span class="sep">|</span> Sellerie</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Snacks</span>
+          <ul>
+            <li><strong style="font-family:'Manrope',sans-serif;font-weight:600;color:var(--ink);">Wraps</strong>: Salat <span class="sep">|</span> Teriyaki-Hähnchen <span class="sep">|</span> Avocado <span class="sep">|</span> Gurke <span class="sep">|</span> Mango-Curycreme</li>
+            <li>Paprikacreme <span class="sep">|</span> Avocado <span class="sep">|</span> Tomaten <span class="sep">|</span> Sprossen <span class="sep">|</span> Cashewkerne</li>
+            <li>Körniger Frischkäse <span class="sep">|</span> gegrilltes Gemüse <span class="sep">|</span> Wildkräutersalat</li>
+            <li>Senf-Dill-Creme <span class="sep">|</span> geräucherter Lachs <span class="sep">|</span> Gurke <span class="sep">|</span> Radieschen <span class="sep">|</span> Salat</li>
+            <li>Belegte Vollkorn-Sandwiches</li>
+            <li>Gemüsesticks <span class="sep">|</span> Kräuter-Dip</li>
+            <li>Falafelspieße <span class="sep">|</span> Hummus</li>
+            <li>Tofu-Spieße <span class="sep">|</span> Kokosmantel <span class="sep">|</span> Soja-Marinade</li>
+          </ul>
+        </div>
+
+        <div class="buffet-course">
+          <span class="buffet-course-label">Süß — eine Auswahl nach Wunsch</span>
+          <ul>
+            <li>Skyr Cheese-Cake</li>
+            <li class="course-or">oder</li>
+            <li>Protein Pancakes <span class="sep">|</span> Skyr <span class="sep">|</span> Beeren</li>
+            <li class="course-or">oder</li>
+            <li>Overnight Oats <span class="sep">|</span> Früchte</li>
+            <li>Griechischer Joghurt <span class="sep">|</span> Mango <span class="sep">|</span> Zimt <span class="sep">|</span> Honig Nüsse</li>
+            <li class="course-or">oder</li>
+            <li>Verschiedene Müsli-Riegel</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="buffet-side reveal">
+        <h2>Über das <em>Snack-Konzept</em>.</h2>
+        <p>Healthy Snacks ist das gesundheitsbewusste Snack-Konzept für Workshops, Fitness-Studios, Sportveranstaltungen und Teams, die sich aktiv ernähren. Drei Bereiche: Energy Bar mit Shots und Shakes, Snacks mit Wraps und Vollkorn-Sandwiches, plus eine süße Auswahl zur Wahl.</p>
+        <p>Alle Protein-Shakes werden frisch ohne Pulver zubereitet — Banane mit Skyr und Beeren oder Avocado mit Chiasamen und Mandelmilch. Wraps gibt es in vier Variationen mit Teriyaki-Hähnchen, geräuchertem Lachs, gegrilltem Gemüse oder vegan. Süß wahlweise Skyr-Cheesecake, Protein-Pancakes, Overnight Oats oder Müsli-Riegel.</p>
+
+        <div class="buffet-images">
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=700&q=85" alt="Smoothies und Shots">
+            <span class="buffet-image-caption">Drinks</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=700&q=85" alt="Wraps">
+            <span class="buffet-image-caption">Wraps</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=700&q=85" alt="Gemüsesticks">
+            <span class="buffet-image-caption">Snacks</span>
+          </div>
+          <div class="buffet-image">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&q=85" alt="Skyr Cheese-Cake">
+            <span class="buffet-image-caption">Süß</span>
+          </div>
+        </div>
+
+        <div class="buffet-info-grid">
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Ab</div>
+            <div class="buffet-info-value">25 Personen</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Profil</div>
+            <div class="buffet-info-value">Healthy &amp; Aktiv</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Anlass</div>
+            <div class="buffet-info-value">Workshop &amp; Sport</div>
+          </div>
+          <div class="buffet-info-card">
+            <div class="buffet-info-label">Standard</div>
+            <div class="buffet-info-value">HACCP-zert.</div>
+          </div>
+        </div>
+
+        <a href="kontakt.html" class="btn btn-primary" data-magnetic>Snacks anfragen <span class="arrow"></span></a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section class="buffet-cta-section">
+  <div class="container">
+    <span class="eyebrow center">Weiter entdecken</span>
+    <h2>Weitere <em>Healthy-Konzepte</em>.</h2>
+    <p>Bowls, Protein-Büffet oder Vegetarisches-Veganes Büffet — entdecke unsere weiteren leichten Konzepte.</p>
+    <div class="buffet-cta-row">
+      <a href="menue.html#business" class="btn btn-outline">Alle Business <span class="arrow"></span></a>
+      <a href="kontakt.html" class="btn btn-primary" data-magnetic>Beratung anfragen <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-newsletter">
+      <h3>Saisonale Büffet-Ideen <em>direkt</em> in Ihr Postfach.</h3>
+      <p>Saisonale Menüs, neue Locations, exklusive Tastings. Vier Mal im Jahr — und kein Wort zu viel.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+        <button type="submit">Anmelden →</button>
+      </form>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/kleins-logo.png" alt="Klein's Catering Köln" class="footer-brand-img">
+        </div>
+        <p class="footer-tag">Wir kochen für Köln &mdash; seit mehr als 25 Jahren. HACCP-zertifiziert, frisch zubereitet und persönlich beraten. Inh. Michaela Klein.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="menue.html#basics">Klassische Büffets</a></li>
+          <li><a href="menue.html#basics">Internationale Küche</a></li>
+          <li><a href="menue.html#basics">Specials &amp; Live Cooking</a></li>
+          <li><a href="menue.html#komfort">Fitness &amp; Healthy</a></li>
+          <li><a href="menue.html#business">Business &amp; Fingerfood</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="leistungen.html#process">Ablauf</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Cookie-Einstellungen</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 KLEIN'S CATERING · Inh. Michaela Klein · Alle Rechte vorbehalten</div>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
